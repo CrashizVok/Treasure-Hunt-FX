@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.demo1.HelloController">
+
+    <top>
+        <VBox spacing="5.0">
+            <padding>
+                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0"/>
+            </padding>
+            <HBox spacing="5.0">
+                <Label text="Nehézség:"/>
+                <ComboBox fx:id="difficultyBox"/>
+                <Button fx:id="startButton" text="Indítás" onAction="#onStartClick"/>
+                <Button text="Új Játék" onAction="#onNewGameClick"/>
+            </HBox>
+            <Label fx:id="tipsLabel" text="Tippek: 0 / 0"/>
+            <Label fx:id="feedbackLabel" text="Visszajelzés: -"/>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane>
+            <content>
+                <GridPane fx:id="grid"/>
+            </content>
+        </ScrollPane>
+    </center>
+
+    <bottom>
+        <Label fx:id="statusLabel" text="Válassz nehézséget, majd nyomj az Indításra">
+            <padding>
+                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0"/>
+            </padding>
+        </Label>
+    </bottom>
+</BorderPane>
